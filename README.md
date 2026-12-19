@@ -58,7 +58,7 @@
 | [Gutenberg 预训练入口](https://github.com/rasbt/LLMs-from-scratch/commit/5c086406c49b09a1186f2a68c6db92d343b038ef) | 关闭调试模式时应选正式训练配置；对照启动参数和实际模型大小。 |
 | [Qwen3 Instruct 的 tokenizer](https://github.com/rasbt/LLMs-from-scratch/commit/9f3448c2feb169cfcfff068724392ac53aba59d7) | 指令模型示例需要使用对应的 tokenizer，核对提示模板与模型变体。 |
 | [Gemma 4 的跨层 KV 共享](https://github.com/rasbt/LLMs-from-scratch/commit/e5030afcbe34730c2f99337662df503004bf01c7) | 分别检查带 KV 缓存和无缓存示例的跨层共享。 |
-| [Tiny Aya 的起始 token](https://github.com/rasbt/LLMs-from-scratch/commit/a5a40a02f2fc036faec7968989a1ffca62f8fca0) | 检查聊天模板与 tokenizer 组合后是否重复加入 BOS。 |
+| [Tiny Aya 的起始 token](https://github.com/rasbt/LLMs-from-scratch/commit/a5a40a02f2fc036faec7968989a1ffca62f8fca0) | 本地两个 Tiny Aya Notebook 已取消聊天模板后的重复 BOS；普通文本编码保留默认行为。 |
 
 原书正文与图像由出版社提供。勘误请从 [Manning 书页的 Errata 入口](https://www.manning.com/books/build-a-large-language-model-from-scratch) 查看，配套代码的改动见上游提交。延伸练习可用[作者逐章视频课](https://www.manning.com/livevideo/master-and-build-large-language-models)与[自测题](https://www.manning.com/books/test-yourself-on-build-a-large-language-model-from-scratch)。
 
